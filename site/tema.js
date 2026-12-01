@@ -1,0 +1,1 @@
+(function () { var k; try { k = localStorage.getItem('tema'); } catch (e) { /* boş */ } if (k === 'koyu' || (k !== 'acik' && matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.setAttribute('data-koyu', ''); })();
